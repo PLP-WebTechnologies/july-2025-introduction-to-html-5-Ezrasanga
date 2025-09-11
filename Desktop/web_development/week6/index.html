@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javascript Events</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <button onclick="toggleTheme()">Toggle Dark Mode</button>
+    <button id="myButton">Click me</button>
+    <button id="myButton2">Click me too</button>
+    <p onmouseover="this.style.color='red'" onmouseout="this.style.color='green'">Hover over me!</p>
+    <p id="myParagraph">Waiting...</p>
+    <input type="text" id="myInput" placeholder="Type something" onfocus="this.style.background='yellow'">
+    <!-- Drag & Drop Area -->
+    <div id="dropArea" >Drope Zone</div>
+        <img src="https://cdn.pixabay.com/photo/2025/08/21/09/51/rouen-cathedral-9787080_1280.jpg" 
+        alt="Interior of a temple" 
+        width="300" 
+        id="dragImage"
+        draggable="true">
+        <p>Drag the image above and drop it here</p>
+    <script src="script.js"></script>
+</body>
+</html>
